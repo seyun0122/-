@@ -46,7 +46,7 @@ HIGH_DIM_MC_N = 50_000
 # 사용할 테스트 함수 이름 목록
 # (functions.py 의 FUNCTIONS 딕셔너리 키와 일치해야 함)
 # ──────────────────────────────────────────────
-FUNCTIONS_1D = ["sin", "gaussian_peak", "runge", "step"]
+FUNCTIONS_1D = ["sin", "sin10x", "gaussian_peak", "runge", "step", "steep_sigmoid"]
 FUNCTIONS_HD = ["exp_product", "sum_of_squares"]
 
 # ──────────────────────────────────────────────
